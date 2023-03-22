@@ -1,0 +1,12 @@
+.vs
+/**/log/*
+*.aps
+*.cache
+*.eto
+*.suo
+*.user
+*.sln
+packages
+/**/bin/*
+/**/obj/*
+MFoundation.Test/*
