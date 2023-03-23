@@ -8,6 +8,12 @@ type IError =
     abstract member StackTrace: string
 
 
+[<AllowNullLiteral>]
+type ErrorAnnotation<'T> private () =
+    class
+    end
+
+
 module Error =
     let getMessage (error: #IError) = error.Message
 
@@ -19,6 +25,8 @@ module Error =
         Debug.Print(error.StackTrace)
 
     let inline wrap (error: ^T) : ^U = ((^T or ^U): (static member Wrap: ^T -> ^U) error)
+
+    let inline annotate<'T> : ErrorAnnotation<'T> = null
 
 
 [<AbstractClass>]

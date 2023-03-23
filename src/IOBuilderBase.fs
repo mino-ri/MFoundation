@@ -26,6 +26,7 @@ module IOBuilderTypes =
         and 'Awaiter: (member IsCompleted: bool with get)
         and 'Awaiter: (member GetResult: unit -> 'Result)> = 'TaskLike
 
+
 open IOBuilderTypes
 
 type IOBuilderBase internal () =
@@ -72,6 +73,10 @@ module IOBuilderBaseExtensions2 =
 [<AutoOpen>]
 module IOBuilderBaseExtensions1 =
     type IOBuilderBase with
+        member inline _.Bind(_: ErrorAnnotation<'Error>, continuation: unit -> IOCode<'T, 'Ok, 'Error>) =
+            IOCode<'T, 'Ok, 'Error>(fun sm -> (continuation ()).Invoke(&sm))
+
+
         member inline _.Bind(result: Result<'T, 'Error>, continuation: 'T -> IOCode<'U, 'Ok, 'Error>) =
             IOCode<'U, 'Ok, 'Error>(fun sm ->
                 match result with
