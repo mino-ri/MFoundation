@@ -5,7 +5,12 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 
+  <PropertyGroup Condition="'$(Configuration)'=='MFTest'">
+    <DefineConstants>TRACE;DEBUG;NET;NET7_0;NETCOREAPP</DefineConstants>
+  </PropertyGroup>
+
   <ItemGroup>
+    <Compile Include="src\ExcludeCodeCoverage.fs" Condition="'$(Configuration)'!='MFTest'" />
     <Compile Include="src/Error.fs" />
     <Compile Include="src/IO.fs" />
     <Compile Include="src/IOBuilderBase.fs" />
@@ -23,6 +28,8 @@
     <Compile Include="src/ListModule.fs" />
     <Compile Include="src/ResultModule.fs" />
     <Compile Include="src/IOModule.fs" />
+    <Compile Include="src\RingArraySegment.fs" />
+    <Compile Include="src\UndoStack.fs" />
   </ItemGroup>
 
 </Project>
