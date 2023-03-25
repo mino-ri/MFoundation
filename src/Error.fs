@@ -1,6 +1,9 @@
 namespace MFoundation
 
 open System.Diagnostics
+open System
+open System.IO
+open System.Text.Json
 
 
 type IError =
@@ -75,15 +78,48 @@ type ExceptionError(exn: exn, message: string) =
         member _.StackTrace = exn.StackTrace
 
 
+[<RequireQualifiedAccess>]
 type IOError =
-    | IOError of inner: ExceptionError
+    | Argument of exn
+    | ResourceNotFound of exn
+    | AccessDenied of exn
+    | Format of exn
+    | IO of exn
+    | Unknown of exn
 
-    member private this.InnerError: IError =
+    member this.Exception =
         match this with
-        | IOError(error) -> error
+        | Argument(ex) -> ex
+        | ResourceNotFound(ex) -> ex
+        | AccessDenied(ex) -> ex
+        | IO(ex) -> ex
+        | Format(ex) -> ex
+        | Unknown(ex) -> ex
 
-    static member Wrap(exn: exn) = IOError(ExceptionError(exn))
+    member this.CanRetry =
+        match this with
+        | ResourceNotFound _
+        | AccessDenied _
+        | IO _ -> true
+        | Argument _
+        | Format _
+        | Unknown _ -> false
+
+    static member Wrap(ex: exn) =
+        match ex with
+        | :? ArgumentException
+        | :? ArgumentNullException
+        | :? ArgumentOutOfRangeException
+        | :? PathTooLongException
+        | :? NotSupportedException -> Argument(ex)
+        | :? DirectoryNotFoundException
+        | :? FileNotFoundException -> ResourceNotFound(ex)
+        | :? UnauthorizedAccessException -> AccessDenied(ex)
+        | :? JsonException
+        | :? FormatException -> Format(ex)
+        | :? IOException -> IO(ex)
+        | _ -> Unknown(ex)
 
     interface IError with
-        member this.Message = this.InnerError.Message
-        member this.StackTrace = this.InnerError.StackTrace
+        member this.Message = this.Exception.Message
+        member this.StackTrace = this.Exception.StackTrace

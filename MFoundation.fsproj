@@ -30,6 +30,7 @@
     <Compile Include="src/IOModule.fs" />
     <Compile Include="src\RingArraySegment.fs" />
     <Compile Include="src\UndoStack.fs" />
+    <Compile Include="src\File.fs" />
   </ItemGroup>
 
 </Project>
