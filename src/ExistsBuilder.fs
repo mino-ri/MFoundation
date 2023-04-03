@@ -1,6 +1,8 @@
 namespace MFoundation
 
+open System.Diagnostics.CodeAnalysis
 
+[<ExcludeFromCodeCoverage>]
 type ExistsBuilder internal () =
     member inline _.Bind(m: 'T option, [<InlineIfLambda>] f: 'T -> bool) =
         match m with

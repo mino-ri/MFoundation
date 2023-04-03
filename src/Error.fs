@@ -1,9 +1,10 @@
 namespace MFoundation
 
-open System.Diagnostics
 open System
 open System.IO
 open System.Text.Json
+open System.Diagnostics
+open System.Diagnostics.CodeAnalysis
 
 
 type IError =
@@ -11,12 +12,12 @@ type IError =
     abstract member StackTrace: string
 
 
-[<AllowNullLiteral>]
+[<AllowNullLiteral; ExcludeFromCodeCoverage>]
 type ErrorAnnotation<'T> private () =
     class
     end
 
-
+[<ExcludeFromCodeCoverage>]
 module Error =
     let getMessage (error: #IError) = error.Message
 
@@ -32,7 +33,7 @@ module Error =
     let inline annotate<'T> : ErrorAnnotation<'T> = null
 
 
-[<AbstractClass>]
+[<AbstractClass; ExcludeFromCodeCoverage>]
 type ErrorBase(message: string) =
     let stackTrace = string (StackTrace(2))
 
@@ -44,28 +45,28 @@ type ErrorBase(message: string) =
         member _.StackTrace = stackTrace
 
 
-[<Sealed>]
+[<Sealed; ExcludeFromCodeCoverage>]
 type NoValueError() =
     inherit ErrorBase("値がありません。")
 
 
-[<Sealed>]
+[<Sealed; ExcludeFromCodeCoverage>]
 type ValueNotFoundError(id: obj) =
     inherit ErrorBase($"キー%A{id}を持つ値がありません。")
     member _.Id = id
 
 
-[<Sealed>]
+[<Sealed; ExcludeFromCodeCoverage>]
 type NegativeValueError() =
     inherit ErrorBase("0以下の値を正数型に設定できません。")
 
 
-[<Sealed>]
+[<Sealed; ExcludeFromCodeCoverage>]
 type ZeroValueError() =
     inherit ErrorBase("ゼロ値を非ゼロ型に設定できません。")
 
 
-[<Sealed>]
+[<Sealed; ExcludeFromCodeCoverage>]
 type ExceptionError(exn: exn, message: string) =
     new(exn: exn) = ExceptionError(exn, exn.Message)
     member _.Message = message
@@ -78,7 +79,7 @@ type ExceptionError(exn: exn, message: string) =
         member _.StackTrace = exn.StackTrace
 
 
-[<RequireQualifiedAccess>]
+[<RequireQualifiedAccess; ExcludeFromCodeCoverage>]
 type IOError =
     | Argument of exn
     | ResourceNotFound of exn

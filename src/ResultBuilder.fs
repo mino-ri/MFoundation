@@ -1,6 +1,8 @@
 namespace MFoundation
 
+open System.Diagnostics.CodeAnalysis
 
+[<ExcludeFromCodeCoverage>]
 type ResultBuilder() =
     member inline _.Zero() = Ok()
     member inline _.Return(value: 'T) = Ok(value)
@@ -14,7 +16,7 @@ type ResultBuilder() =
         | Error(error) -> catch error
 
 
-[<AutoOpen>]
+[<AutoOpen; ExcludeFromCodeCoverage>]
 module BuildersPriority2 =
     type ResultBuilder with
         member inline _.Bind(m: Result<'T, 'InnerError>, [<InlineIfLambda>] f: 'T -> Result<'U, 'Error>) =
@@ -28,7 +30,7 @@ module BuildersPriority2 =
             | Error(error) -> Error(Error.wrap error)
 
 
-[<AutoOpen>]
+[<AutoOpen; ExcludeFromCodeCoverage>]
 module BuildersPriority1 =
     type ResultBuilder with
         member inline _.Bind(m: Result<'T, 'Error>, [<InlineIfLambda>] f: 'T -> Result<'U, 'Error>) =

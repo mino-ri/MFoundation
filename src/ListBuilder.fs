@@ -1,6 +1,8 @@
 namespace MFoundation
 
-[<AbstractClass>]
+open System.Diagnostics.CodeAnalysis
+
+[<AbstractClass; ExcludeFromCodeCoverage>]
 type ListBuilderBase internal () =
     member inline _.Bind(m: 'T list, [<InlineIfLambda>] f: 'T -> 'U list -> 'U list) = fun (lst: 'U list) -> List.foldBack f m lst
 
@@ -51,10 +53,14 @@ type ListBuilderBase internal () =
 
     member inline _.Delay([<InlineIfLambda>] f: unit -> 'T list -> 'T list) = f
 
+
+[<ExcludeFromCodeCoverage>]
 type ListAppenderBuilder internal () =
     inherit ListBuilderBase()
     member inline _.Run([<InlineIfLambda>] f: unit -> 'T list -> 'T list) = fun lst -> f () lst
 
+
+[<ExcludeFromCodeCoverage>]
 type ListBuilder internal () =
     inherit ListBuilderBase()
     member inline _.Run([<InlineIfLambda>] f: unit -> 'T list -> 'T list) = f () []

@@ -1,14 +1,17 @@
 namespace MFoundation
 
+
 #nowarn "3513"
 
 open System
 open System.Threading.Tasks
+open System.Diagnostics.CodeAnalysis
 open System.Runtime.CompilerServices
 open Microsoft.FSharp.Core.CompilerServices
 open Microsoft.FSharp.Core.CompilerServices.StateMachineHelpers
 open IOBuilderTypes
 
+[<ExcludeFromCodeCoverage>]
 type IOCatchBuilder internal () =
     inherit IOBuilderBase()
     static member inline RunDynamic(code: IOCode<'T, 'T, 'Error>) : IO<'T, 'Error> =
@@ -67,7 +70,7 @@ type IOCatchBuilder internal () =
         ResumableCode.TryWith(body, catch)
 
 
-[<AutoOpen>]
+[<AutoOpen; ExcludeFromCodeCoverage>]
 module IOCatchBuilderExtensions2 =
     // TaskLike型
     type IOCatchBuilder with
@@ -115,7 +118,7 @@ module IOCatchBuilderExtensions2 =
             this.Bind(task, (fun v -> this.Return(v)))
 
 
-[<AutoOpen>]
+[<AutoOpen; ExcludeFromCodeCoverage>]
 module IOCatchBuilderExtensions1 =
     // Task型
     type IOCatchBuilder with

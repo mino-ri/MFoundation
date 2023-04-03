@@ -1,5 +1,8 @@
 namespace MFoundation
 
+open System.Diagnostics.CodeAnalysis
+
+[<ExcludeFromCodeCoverage>]
 type ValueOptionBuilder internal () =
     member inline _.Bind(m, f) =
         match m with

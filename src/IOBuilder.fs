@@ -1,13 +1,16 @@
 namespace MFoundation
 
+
 #nowarn "3513"
 
 open System
+open System.Diagnostics.CodeAnalysis
 open System.Runtime.CompilerServices
 open Microsoft.FSharp.Core.CompilerServices
 open Microsoft.FSharp.Core.CompilerServices.StateMachineHelpers
 open IOBuilderTypes
 
+[<ExcludeFromCodeCoverage>]
 type IOBuilder internal () =
     inherit IOBuilderBase()
     static member RunDynamic(code: IOCode<'T, 'T, 'Error>) : IO<'T, 'Error> =
@@ -79,7 +82,7 @@ type IOBuilder internal () =
         )
 
 
-[<AutoOpen>]
+[<AutoOpen; ExcludeFromCodeCoverage>]
 module IOBuilderExtensions2 =
     // Wrap による Error の自動変換
     type IOBuilder with
@@ -133,7 +136,7 @@ module IOBuilderExtensions2 =
         member inline this.ReturnFrom(task: IO<'T, 'Error>) = this.Bind(task, (fun v -> this.Return(v)))
 
 
-[<AutoOpen>]
+[<AutoOpen; ExcludeFromCodeCoverage>]
 module IOBuilderExtensions1 =
     // 全体と一致するErrorを持つBind
     type IOBuilder with

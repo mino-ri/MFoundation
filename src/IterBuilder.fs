@@ -1,6 +1,9 @@
 namespace MFoundation
 
+open System.Diagnostics.CodeAnalysis
 
+
+[<ExcludeFromCodeCoverage>]
 type IterBuilder internal () =
     member inline _.Bind(m, [<InlineIfLambda>] f) =
         match m with

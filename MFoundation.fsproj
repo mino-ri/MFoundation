@@ -6,11 +6,11 @@
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)'=='MFTest'">
-    <DefineConstants>TRACE;DEBUG;NET;NET7_0;NETCOREAPP</DefineConstants>
+    <DefineConstants>TRACE;DEBUG;NET;NET7_0;NETCOREAPP;MFTest</DefineConstants>
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="src\ExcludeCodeCoverage.fs" Condition="'$(Configuration)'!='MFTest'" />
+    <Compile Include="src\ExcludeCodeCoverage.fs" />
     <Compile Include="src/Error.fs" />
     <Compile Include="src/IO.fs" />
     <Compile Include="src/IOBuilderBase.fs" />

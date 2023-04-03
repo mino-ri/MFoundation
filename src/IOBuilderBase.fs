@@ -1,9 +1,11 @@
 namespace MFoundation
 
 open System
+open System.Diagnostics.CodeAnalysis
 open System.Runtime.CompilerServices
 open Microsoft.FSharp.Core.CompilerServices
 
+[<ExcludeFromCodeCoverage>]
 module IOBuilderTypes =
     [<Struct; NoComparison; NoEquality>]
     type IOStateMachineData<'T, 'Error> =
@@ -29,6 +31,7 @@ module IOBuilderTypes =
 
 open IOBuilderTypes
 
+[<ExcludeFromCodeCoverage>]
 type IOBuilderBase internal () =
     member inline _.Delay(f: unit -> IOCode<'T, 'Ok, 'Error>) : IOCode<'T, 'Ok, 'Error> = ResumableCode.Delay(f)
 
@@ -56,7 +59,7 @@ type IOBuilderBase internal () =
     member inline _.Zero() : IOCode<unit, 'Ok, 'Error> = ResumableCode.Zero()
 
 
-[<AutoOpen>]
+[<AutoOpen; ExcludeFromCodeCoverage>]
 module IOBuilderBaseExtensions2 =
     type IOBuilderBase with
         [<NoEagerConstraintApplication>]
@@ -70,7 +73,7 @@ module IOBuilderBaseExtensions2 =
             )
 
 
-[<AutoOpen>]
+[<AutoOpen; ExcludeFromCodeCoverage>]
 module IOBuilderBaseExtensions1 =
     type IOBuilderBase with
         member inline _.Bind(_: ErrorAnnotation<'Error>, continuation: unit -> IOCode<'T, 'Ok, 'Error>) =
