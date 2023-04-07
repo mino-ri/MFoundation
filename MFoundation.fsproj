@@ -10,7 +10,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="src\ExcludeCodeCoverage.fs" />
+    <Compile Include="src/ExcludeCodeCoverage.fs" />
     <Compile Include="src/Error.fs" />
     <Compile Include="src/IO.fs" />
     <Compile Include="src/IOBuilderBase.fs" />
@@ -24,13 +24,14 @@
     <Compile Include="src/Positive.fs" />
     <Compile Include="src/NotZero.fs" />
     <Compile Include="src/Operators.fs" />
+    <Compile Include="src/Command.fs" />
     <Compile Include="src/SeqModule.fs" />
     <Compile Include="src/ListModule.fs" />
     <Compile Include="src/ResultModule.fs" />
     <Compile Include="src/IOModule.fs" />
-    <Compile Include="src\RingArraySegment.fs" />
-    <Compile Include="src\UndoStack.fs" />
-    <Compile Include="src\File.fs" />
+    <Compile Include="src/RingArraySegment.fs" />
+    <Compile Include="src/UndoStack.fs" />
+    <Compile Include="src/File.fs" />
   </ItemGroup>
 
 </Project>
