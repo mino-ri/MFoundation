@@ -56,11 +56,14 @@ type Command() =
                 UseShellExecute = false,
                 RedirectStandardOutput = getOutput,
                 RedirectStandardError = options.HandleStdErr,
-                RedirectStandardInput = options.Input.IsSome,
-                StandardOutputEncoding = Encoding.UTF8,
-                StandardErrorEncoding = Encoding.UTF8,
-                StandardInputEncoding = Encoding.UTF8
+                RedirectStandardInput = options.Input.IsSome
             )
+        if startInfo.RedirectStandardOutput then
+            startInfo.StandardOutputEncoding <- Encoding.UTF8
+        if startInfo.RedirectStandardError then
+            startInfo.StandardErrorEncoding <- Encoding.UTF8
+        if startInfo.RedirectStandardInput then
+            startInfo.StandardInputEncoding <- Encoding.UTF8
         new Process(StartInfo = startInfo)
 
     static let inputToProcess (proc: Process) (options: CommandOptions) =
@@ -96,7 +99,7 @@ type Command() =
     static member Exec(name, args) = Command.Exec(name, args, "", defaultOptions)
 
     static member Get(name, args, workingDictionary, options: CommandOptions) = ioCatch {
-        use proc = createProcess name args workingDictionary false options
+        use proc = createProcess name args workingDictionary true options
         ignore <| proc.Start()
         let inputTask = inputToProcess proc options
         let errorTask = readStdErr proc options
