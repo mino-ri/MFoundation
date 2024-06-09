@@ -23,4 +23,4 @@ type ExistsBuilder internal () =
     member inline _.Bind(m: 'T[], f: 'T -> bool) = Array.exists f m
     member inline _.Bind(m: seq<'T>, f: 'T -> bool) = Seq.exists f m
     member inline _.Zero() = false
-    member inline _.Yield(x: bool) = x
+    member inline _.Return(x: bool) = x

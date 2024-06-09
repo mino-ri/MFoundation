@@ -38,8 +38,18 @@ module BuildersPriority1 =
             | Ok(value) -> f value
             | Error(error) -> Error(error)
 
+        member inline _.Using(resource: 'R when 'R: (member Dispose: unit -> unit), [<InlineIfLambda>] f: 'R -> Result<'U, 'Error>) =
+            try
+                f resource
+            finally
+                resource.Dispose()
 
         member inline _.BindReturn(m: Result<'T, 'Error>, [<InlineIfLambda>] f: 'T -> 'U) =
             match m with
             | Ok(value) -> Ok(f value)
             | Error(error) -> Error(error)
+
+        member inline _.Bind(_: ErrorAnnotation<'Error>, [<InlineIfLambda>] continuation: unit -> Result<'T, 'Error>) = continuation ()
+
+        member inline _.BindReturn(_: ErrorAnnotation<'Error>, [<InlineIfLambda>] continuation: unit -> 'T) : Result<'T, 'Error> =
+            Ok(continuation ())
