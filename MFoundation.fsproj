@@ -4,10 +4,10 @@
     <TargetFramework>net8.0</TargetFramework>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
 
-    <InformationalVersion>1.1.0</InformationalVersion>
-    <VersionPrefix>1.1.0</VersionPrefix>
+    <InformationalVersion>1.1.2</InformationalVersion>
+    <VersionPrefix>1.1.2</VersionPrefix>
     <Authors>mino-ri</Authors>
-    <Copyright>© 2023 mino-ri</Copyright>
+    <Copyright>© 2024 mino-ri</Copyright>
 
     <PackageProjectUrl>https://github.com/mino-ri/MFoundation</PackageProjectUrl>
     <RepositoryUrl>$(PackageProjectUrl)</RepositoryUrl>
@@ -24,10 +24,12 @@
     <Compile Include="src/IOBuilder.fs" />
     <Compile Include="src/IOCatchBuilder.fs" />
     <Compile Include="src/ExistsBuilder.fs" />
+    <Compile Include="src/ForAllBuilder.fs" />
     <Compile Include="src/IterBuilder.fs" />
     <Compile Include="src/ValueOptionBuilder.fs" />
     <Compile Include="src/ResultBuilder.fs" />
     <Compile Include="src/ListBuilder.fs" />
+    <Compile Include="src/Tuple.fs" />
     <Compile Include="src/Positive.fs" />
     <Compile Include="src/NotZero.fs" />
     <Compile Include="src/Operators.fs" />
@@ -43,7 +45,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="7.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="8.0.0" />
   </ItemGroup>
 
 </Project>

@@ -24,38 +24,40 @@ type File =
     static member Create(path: string) : Result<Stream, IOError> =
         File.CatchResult(fun () ->
             ignore <| Directory.CreateDirectory(Path.GetDirectoryName(path))
-            SysFile.OpenRead(path)
+            SysFile.Create(path)
         )
 
-    static member ReadJson(path: string, [<Optional; DefaultParameterValue(CancellationToken())>] cancellationToken) : IO<'T, IOError> = ioCatch {
-        use! stream = File.OpenRead(path)
-        let! json = JsonSerializer.DeserializeAsync<'T>(stream, cancellationToken = cancellationToken)
-        return json
-    }
+    static member ReadJson
+        (
+            path: string,
+            [<Optional; DefaultParameterValue(null: JsonSerializerOptions)>] options: JsonSerializerOptions,
+            [<Optional; DefaultParameterValue(CancellationToken())>] cancellationToken
+        ) : IO<'T, IOError> =
+        ioCatch {
+            use! stream = File.OpenRead(path)
+            let! json = JsonSerializer.DeserializeAsync<'T>(stream, options, cancellationToken)
+            return json
+        }
 
     static member WriteJson
         (
             path: string,
             value: 'T,
+            [<Optional; DefaultParameterValue(null: JsonSerializerOptions)>] options: JsonSerializerOptions,
             [<Optional; DefaultParameterValue(CancellationToken())>] cancellationToken
         ) : IO<unit, IOError> =
         ioCatch {
             ignore <| Directory.CreateDirectory(Path.GetDirectoryName(path))
             use! stream = File.Create(path)
-            do! JsonSerializer.SerializeAsync(stream, value, cancellationToken = cancellationToken)
+            do! JsonSerializer.SerializeAsync(stream, value, options, cancellationToken)
         }
 
     static member ReadUtf8Text
-        (
-            path: string,
-            [<Optional; DefaultParameterValue(CancellationToken())>] cancellationToken
-        ) : IO<string, IOError> =
+        (path: string, [<Optional; DefaultParameterValue(CancellationToken())>] cancellationToken)
+        : IO<string, IOError> =
         ioCatch { return! SysFile.ReadAllTextAsync(path, Encoding.UTF8, cancellationToken) }
 
     static member WriteUtf8Text
-        (
-            path,
-            text,
-            [<Optional; DefaultParameterValue(CancellationToken())>] cancellationToken
-        ) : IO<unit, IOError> =
+        (path, text, [<Optional; DefaultParameterValue(CancellationToken())>] cancellationToken)
+        : IO<unit, IOError> =
         ioCatch { do! SysFile.WriteAllTextAsync(path, text, cancellationToken) }

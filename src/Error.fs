@@ -8,28 +8,34 @@ open System.Diagnostics.CodeAnalysis
 
 
 type IError =
-    abstract member Message: string
-    abstract member StackTrace: string
+    interface
+        abstract member Message: string
+        abstract member StackTrace: string
 
+        static member Wrap(error: #IError) = error :> IError
+    end
 
 [<AllowNullLiteral; ExcludeFromCodeCoverage>]
-type ErrorAnnotation<'T> private () =
-    class
-    end
+type ErrorAnnotation<'T> private () = class end
 
 [<ExcludeFromCodeCoverage>]
 module Error =
+    [<CompiledName("GetMessage")>]
     let getMessage (error: #IError) = error.Message
 
+    [<CompiledName("GetStackTrace")>]
     let getStackTrace (error: #IError) = error.StackTrace
 
+    [<CompiledName("Print")>]
     let print (error: #IError) =
         Debug.Print(error.GetType().Name)
         Debug.Print(error.Message)
         Debug.Print(error.StackTrace)
 
+    [<CompiledName("Wrap")>]
     let inline wrap (error: ^T) : ^U = ((^T or ^U): (static member Wrap: ^T -> ^U) error)
 
+    [<CompiledName("Annotate")>]
     let inline annotate<'T> : ErrorAnnotation<'T> = null
 
 

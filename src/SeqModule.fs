@@ -1,15 +1,18 @@
 module MFoundation.Seq
 
+[<CompiledName("AsArray")>]
 let asArray (source: seq<'T>) =
     match source with
     | :? ('T[]) as ar -> ar
     | _ -> Array.ofSeq source
 
+[<CompiledName("AsList")>]
 let asList (source: seq<'T>) =
     match source with
     | :? ('T list) as lst -> lst
     | _ -> List.ofSeq source
 
+[<CompiledName("Choose")>]
 let vChoose (chooser: 'T -> 'U voption) (source: seq<'T>) = seq {
     for item in source do
         match chooser item with
@@ -17,6 +20,7 @@ let vChoose (chooser: 'T -> 'U voption) (source: seq<'T>) = seq {
         | ValueNone -> ()
 }
 
+[<CompiledName("Choose")>]
 let rChoose (chooser: 'T -> Result<'U, 'Error>) (source: seq<'T>) = seq {
     for item in source do
         match chooser item with
@@ -24,6 +28,7 @@ let rChoose (chooser: 'T -> Result<'U, 'Error>) (source: seq<'T>) = seq {
         | Error _ -> ()
 }
 
+[<CompiledName("ValueIndexed")>]
 let vIndexed (sequence: seq<'T>) = seq {
     let mutable i = 0
     for item in sequence do
@@ -31,6 +36,7 @@ let vIndexed (sequence: seq<'T>) = seq {
         i <- i + 1
 }
 
+[<CompiledName("ValueTryFind")>]
 let vTryFind (predicate: 'T -> bool) (source: seq<'T>) : 'T voption =
     let mutable result = ValueNone
     use enumerator = source.GetEnumerator()
@@ -40,6 +46,7 @@ let vTryFind (predicate: 'T -> bool) (source: seq<'T>) : 'T voption =
             result <- ValueSome(value)
     result
 
+[<CompiledName("ValueTryPick")>]
 let vTryPick (chooser: 'T -> 'U voption) (source: seq<'T>) : 'U voption =
     let mutable result = ValueNone
     use enumerator = source.GetEnumerator()
@@ -47,6 +54,7 @@ let vTryPick (chooser: 'T -> 'U voption) (source: seq<'T>) : 'U voption =
         result <- chooser enumerator.Current
     result
 
+[<CompiledName("Switch")>]
 let vSwitch (source: seq<'T voption>) : seq<'T> voption =
     let result = ResizeArray()
     use enumerator = source.GetEnumerator()
@@ -57,6 +65,7 @@ let vSwitch (source: seq<'T voption>) : seq<'T> voption =
         | ValueNone -> hasNone <- true
     if hasNone then ValueNone else ValueSome(result)
 
+[<CompiledName("Switch")>]
 let rSwitch (source: seq<Result<'Ok, 'Error>>) : Result<seq<'Ok>, 'Error> =
     let result = ResizeArray()
     use enumerator = source.GetEnumerator()

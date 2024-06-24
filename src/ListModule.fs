@@ -1,5 +1,6 @@
 module MFoundation.List
 
+[<CompiledName("Choose")>]
 let vChoose (chooser: 'T -> 'U voption) (source: 'T list) = [
     for item in source do
         match chooser item with
@@ -7,6 +8,7 @@ let vChoose (chooser: 'T -> 'U voption) (source: 'T list) = [
         | ValueNone -> ()
 ]
 
+[<CompiledName("Choose")>]
 let rChoose (chooser: 'T -> Result<'U, 'Error>) (source: 'T list) = [
     for item in source do
         match chooser item with
@@ -14,17 +16,20 @@ let rChoose (chooser: 'T -> Result<'U, 'Error>) (source: 'T list) = [
         | Error _ -> ()
 ]
 
+[<CompiledName("ValueTryHead")>]
 let vTryHead (source: 'T list) =
     match source with
     | head :: _ -> ValueSome(head)
     | _ -> ValueNone
 
+[<CompiledName("ValueTryFind")>]
 let rec vTryFind (predicate: 'T -> bool) (source: 'T list) =
     match source with
     | [] -> ValueNone
     | head :: _ when predicate head -> ValueSome(head)
     | _ :: tail -> vTryFind predicate tail
 
+[<CompiledName("ValueTryPick")>]
 let rec vTryPick (chooser: 'T -> 'U voption) (source: 'T list) : 'U voption =
     match source with
     | [] -> ValueNone

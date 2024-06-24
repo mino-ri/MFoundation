@@ -33,20 +33,32 @@ module NotZeroOperator =
 
 
 module NotZero =
+    [<CompiledName("Create")>]
     let create (value: 'T) =
         if value <> Unchecked.defaultof<'T> then
             Ok(NotZero(value))
         else
             Error(ZeroValueError())
 
-    let int8 (value: int) = create value
-    let int16 (value: uint) = create value
-    let int32 (value: float32) = create value
-    let int64 (value: float) = create value
-    let uint8 (value: float) = create value
-    let uint16 (value: float) = create value
-    let uint32 (value: float) = create value
-    let uint64 (value: float) = create value
-    let float32 (value: float) = create value
+    [<CompiledName("Create")>]
+    let int8 (value: int8) = create value
+    [<CompiledName("Create")>]
+    let int16 (value: int16) = create value
+    [<CompiledName("Create")>]
+    let int32 (value: int32) = create value
+    [<CompiledName("Create")>]
+    let int64 (value: int64) = create value
+    [<CompiledName("Create")>]
+    let uint8 (value: uint8) = create value
+    [<CompiledName("Create")>]
+    let uint16 (value: uint16) = create value
+    [<CompiledName("Create")>]
+    let uint32 (value: uint32) = create value
+    [<CompiledName("Create")>]
+    let uint64 (value: uint64) = create value
+    [<CompiledName("Create")>]
+    let float32 (value: float32) = create value
+    [<CompiledName("Create")>]
     let float (value: float) = create value
-    let decimal (value: float) = create value
+    [<CompiledName("Create")>]
+    let decimal (value: decimal) = create value
