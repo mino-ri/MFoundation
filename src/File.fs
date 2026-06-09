@@ -58,6 +58,6 @@ type File =
         ioCatch { return! SysFile.ReadAllTextAsync(path, Encoding.UTF8, cancellationToken) }
 
     static member WriteUtf8Text
-        (path, text, [<Optional; DefaultParameterValue(CancellationToken())>] cancellationToken)
+        (path: string, text: string, [<Optional; DefaultParameterValue(CancellationToken())>] cancellationToken)
         : IO<unit, IOError> =
         ioCatch { do! SysFile.WriteAllTextAsync(path, text, cancellationToken) }

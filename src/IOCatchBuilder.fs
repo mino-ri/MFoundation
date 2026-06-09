@@ -124,11 +124,8 @@ module IOCatchBuilderExtensions1 =
     type IOCatchBuilder with
         [<NoEagerConstraintApplication>]
         static member inline BindDynamic
-            (
-                sm: byref<IOStateMachine<'Ok, 'Error>>,
-                task: Task<'T>,
-                continuation: 'T -> IOCode<'U, 'Ok, 'Error>
-            ) =
+            (sm: byref<IOStateMachine<'Ok, 'Error>>, task: Task<'T>, continuation: 'T -> IOCode<'U, 'Ok, 'Error>)
+            =
             let mutable awaiter = task.GetAwaiter()
             let cont =
                 IOResumptionFunc<'Ok, 'Error>(fun sm ->

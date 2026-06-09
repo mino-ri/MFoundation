@@ -88,11 +88,8 @@ module IOBuilderExtensions2 =
     type IOBuilder with
         [<NoEagerConstraintApplication>]
         static member inline BindDynamic
-            (
-                sm: byref<IOStateMachine<'Ok, 'Error>>,
-                task: IO<'T, 'InnerError>,
-                continuation: 'T -> IOCode<'U, 'Ok, 'Error>
-            ) =
+            (sm: byref<IOStateMachine<'Ok, 'Error>>, task: IO<'T, 'InnerError>, continuation: 'T -> IOCode<'U, 'Ok, 'Error>)
+            =
             let mutable awaiter = task.GetAwaiter()
             let cont =
                 IOResumptionFunc<'Ok, 'Error>(fun sm ->
@@ -141,11 +138,8 @@ module IOBuilderExtensions1 =
     // 全体と一致するErrorを持つBind
     type IOBuilder with
         static member inline BindDynamic
-            (
-                sm: byref<IOStateMachine<'Ok, 'Error>>,
-                task: IO<'T, 'Error>,
-                continuation: 'T -> IOCode<'U, 'Ok, 'Error>
-            ) =
+            (sm: byref<IOStateMachine<'Ok, 'Error>>, task: IO<'T, 'Error>, continuation: 'T -> IOCode<'U, 'Ok, 'Error>)
+            =
             let mutable awaiter = task.GetAwaiter()
             let cont =
                 IOResumptionFunc<'Ok, 'Error>(fun sm ->
