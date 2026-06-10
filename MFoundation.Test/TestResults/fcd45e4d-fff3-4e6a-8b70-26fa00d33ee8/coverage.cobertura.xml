@@ -1,0 +1,2866 @@
+<?xml version="1.0" encoding="utf-8"?>
+<coverage line-rate="0.2584" branch-rate="0.1368" version="1.9" timestamp="1781049377" lines-covered="115" lines-valid="445" branches-covered="55" branches-valid="402">
+  <sources>
+    <source>D:/codes/MFoundation/src/</source>
+  </sources>
+  <packages>
+    <package name="MFoundation" line-rate="0.2584" branch-rate="0.1368" complexity="522">
+      <classes>
+        <class name="MFoundation.IError" filename="Error.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Wrap" signature="(a)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="15" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="15" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.Positive`1" filename="Positive.fs" line-rate="0" branch-rate="1" complexity="12">
+          <methods>
+            <method name="get_Value" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="15" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="16" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="18" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="19" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.Positive`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="20" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="8" hits="0" branch="False" />
+            <line number="10" hits="0" branch="False" />
+            <line number="11" hits="0" branch="False" />
+            <line number="12" hits="0" branch="False" />
+            <line number="13" hits="0" branch="False" />
+            <line number="14" hits="0" branch="False" />
+            <line number="15" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="17" hits="0" branch="False" />
+            <line number="18" hits="0" branch="False" />
+            <line number="19" hits="0" branch="False" />
+            <line number="20" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.Positive" filename="Positive.fs" line-rate="0" branch-rate="0" complexity="13">
+          <methods>
+            <method name="Create" signature="(T)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="38" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="12" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="39" hits="0" branch="False" />
+                <line number="41" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.SByte)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="44" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Int16)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="46" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Int32)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="48" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Int64)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="50" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Byte)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="52" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.UInt16)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="54" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.UInt32)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="56" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.UInt64)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="58" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Single)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="60" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Double)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="62" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Decimal)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="64" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="38" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="12" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="39" hits="0" branch="False" />
+            <line number="41" hits="0" branch="False" />
+            <line number="44" hits="0" branch="False" />
+            <line number="46" hits="0" branch="False" />
+            <line number="48" hits="0" branch="False" />
+            <line number="50" hits="0" branch="False" />
+            <line number="52" hits="0" branch="False" />
+            <line number="54" hits="0" branch="False" />
+            <line number="56" hits="0" branch="False" />
+            <line number="58" hits="0" branch="False" />
+            <line number="60" hits="0" branch="False" />
+            <line number="62" hits="0" branch="False" />
+            <line number="64" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.PositiveOperator" filename="Positive.fs" line-rate="0" branch-rate="0" complexity="3">
+          <methods>
+            <method name="|Positive|" signature="(MFoundation.Positive`1&lt;T&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="25" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="|AsPositive|_|" signature="(T)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="29" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="12" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="30" hits="0" branch="False" />
+                <line number="32" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="25" hits="0" branch="False" />
+            <line number="29" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="12" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="30" hits="0" branch="False" />
+            <line number="32" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.NotZero`1" filename="NotZero.fs" line-rate="0" branch-rate="1" complexity="12">
+          <methods>
+            <method name="get_Value" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="15" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="16" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="18" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="19" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="op_Explicit" signature="(MFoundation.NotZero`1&lt;a&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="20" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="8" hits="0" branch="False" />
+            <line number="10" hits="0" branch="False" />
+            <line number="11" hits="0" branch="False" />
+            <line number="12" hits="0" branch="False" />
+            <line number="13" hits="0" branch="False" />
+            <line number="14" hits="0" branch="False" />
+            <line number="15" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="17" hits="0" branch="False" />
+            <line number="18" hits="0" branch="False" />
+            <line number="19" hits="0" branch="False" />
+            <line number="20" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.NotZero" filename="NotZero.fs" line-rate="0" branch-rate="0" complexity="13">
+          <methods>
+            <method name="Create" signature="(T)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="38" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="39" hits="0" branch="False" />
+                <line number="41" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.SByte)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="44" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Int16)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="46" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Int32)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="48" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Int64)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="50" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Byte)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="52" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.UInt16)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="54" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.UInt32)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="56" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.UInt64)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="58" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Single)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="60" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Double)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="62" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Create" signature="(System.Decimal)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="64" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="38" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="39" hits="0" branch="False" />
+            <line number="41" hits="0" branch="False" />
+            <line number="44" hits="0" branch="False" />
+            <line number="46" hits="0" branch="False" />
+            <line number="48" hits="0" branch="False" />
+            <line number="50" hits="0" branch="False" />
+            <line number="52" hits="0" branch="False" />
+            <line number="54" hits="0" branch="False" />
+            <line number="56" hits="0" branch="False" />
+            <line number="58" hits="0" branch="False" />
+            <line number="60" hits="0" branch="False" />
+            <line number="62" hits="0" branch="False" />
+            <line number="64" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.NotZeroOperator" filename="NotZero.fs" line-rate="0" branch-rate="0" complexity="3">
+          <methods>
+            <method name="|NotZero|" signature="(MFoundation.NotZero`1&lt;T&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="25" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="|AsNotZero|_|" signature="(T)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="29" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="12" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="30" hits="0" branch="False" />
+                <line number="32" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="25" hits="0" branch="False" />
+            <line number="29" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="12" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="30" hits="0" branch="False" />
+            <line number="32" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.StdErrError" filename="Command.fs" line-rate="0" branch-rate="1" complexity="2">
+          <methods>
+            <method name="get_ExitCode" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Int32,System.String)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="16" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="17" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.CommandError" filename="Command.fs" line-rate="0" branch-rate="0" complexity="7">
+          <methods>
+            <method name="Wrap" signature="(System.Exception)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="26" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="get_InnerError" signature="()" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="29" hits="0" branch="True" condition-coverage="0% (0/4)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                    <condition number="18" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="30" hits="0" branch="False" />
+                <line number="31" hits="0" branch="False" />
+                <line number="32" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="MFoundation.IError.get_Message" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="35" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="MFoundation.IError.get_StackTrace" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="36" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="26" hits="0" branch="False" />
+            <line number="29" hits="0" branch="True" condition-coverage="0% (0/4)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+                <condition number="18" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="30" hits="0" branch="False" />
+            <line number="31" hits="0" branch="False" />
+            <line number="32" hits="0" branch="False" />
+            <line number="35" hits="0" branch="False" />
+            <line number="36" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.CommandOptions" filename="Command.fs" line-rate="0" branch-rate="1" complexity="2">
+          <methods>
+            <method name="get_Input" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="40" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="get_HandleStdErr" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="41" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="40" hits="0" branch="False" />
+            <line number="41" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.Command" filename="Command.fs" line-rate="0" branch-rate="0" complexity="27">
+          <methods>
+            <method name="Exec" signature="(System.String,System.String,System.String,MFoundation.CommandOptions)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="88" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Exec" signature="(System.String,System.String,System.String)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="97" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="11" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="Exec" signature="(System.String,System.String)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="99" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="Get" signature="(System.String,System.String,System.String,MFoundation.CommandOptions)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="101" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Get" signature="(System.String,System.String,System.String)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="111" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="11" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="Get" signature="(System.String,System.String)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="113" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="createProcess" signature="(System.String,System.String,System.String,System.Boolean,MFoundation.CommandOptions)" line-rate="0" branch-rate="0" complexity="6">
+              <lines>
+                <line number="50" hits="0" branch="False" />
+                <line number="51" hits="0" branch="False" />
+                <line number="52" hits="0" branch="False" />
+                <line number="53" hits="0" branch="False" />
+                <line number="54" hits="0" branch="False" />
+                <line number="55" hits="0" branch="False" />
+                <line number="56" hits="0" branch="False" />
+                <line number="57" hits="0" branch="False" />
+                <line number="58" hits="0" branch="False" />
+                <line number="59" hits="0" branch="False" />
+                <line number="60" hits="0" branch="False" />
+                <line number="61" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="91" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="62" hits="0" branch="False" />
+                <line number="63" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="115" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="64" hits="0" branch="False" />
+                <line number="65" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="139" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="66" hits="0" branch="False" />
+                <line number="67" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="inputToProcess" signature="(System.Diagnostics.Process,MFoundation.CommandOptions)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="70" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="71" hits="0" branch="False" />
+                <line number="72" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="readStdErr" signature="(System.Diagnostics.Process,MFoundation.CommandOptions)" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="75" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="7" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="76" hits="0" branch="False" />
+                <line number="78" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="30" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="handleResult" signature="(T,System.String,System.Int32)" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="81" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="11" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="82" hits="0" branch="False" />
+                <line number="83" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="33" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="84" hits="0" branch="False" />
+                <line number="86" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="45" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="88" hits="0" branch="False" />
+            <line number="97" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="11" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="99" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="101" hits="0" branch="False" />
+            <line number="111" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="11" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="113" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="50" hits="0" branch="False" />
+            <line number="51" hits="0" branch="False" />
+            <line number="52" hits="0" branch="False" />
+            <line number="53" hits="0" branch="False" />
+            <line number="54" hits="0" branch="False" />
+            <line number="55" hits="0" branch="False" />
+            <line number="56" hits="0" branch="False" />
+            <line number="57" hits="0" branch="False" />
+            <line number="58" hits="0" branch="False" />
+            <line number="59" hits="0" branch="False" />
+            <line number="60" hits="0" branch="False" />
+            <line number="61" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="91" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="62" hits="0" branch="False" />
+            <line number="63" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="115" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="64" hits="0" branch="False" />
+            <line number="65" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="139" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="66" hits="0" branch="False" />
+            <line number="67" hits="0" branch="False" />
+            <line number="70" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="71" hits="0" branch="False" />
+            <line number="72" hits="0" branch="False" />
+            <line number="75" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="7" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="76" hits="0" branch="False" />
+            <line number="78" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="30" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="81" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="11" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="82" hits="0" branch="False" />
+            <line number="83" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="33" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="84" hits="0" branch="False" />
+            <line number="86" hits="0" branch="False" />
+            <line number="45" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$Command" filename="Command.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name=".cctor" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="46" hits="0" branch="False" />
+                <line number="47" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="46" hits="0" branch="False" />
+            <line number="47" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$Command/Exec@88" filename="Command.fs" line-rate="0" branch-rate="0" complexity="34">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="0" complexity="34">
+              <lines>
+                <line number="89" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                    <condition number="30" type="jump" coverage="0%" />
+                    <condition number="89" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="90" hits="0" branch="False" />
+                <line number="91" hits="0" branch="False" />
+                <line number="92" hits="0" branch="False" />
+                <line number="93" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="282" type="jump" coverage="0%" />
+                    <condition number="285" type="jump" coverage="0%" />
+                    <condition number="312" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="94" hits="0" branch="True" condition-coverage="0% (0/22)">
+                  <conditions>
+                    <condition number="405" type="jump" coverage="0%" />
+                    <condition number="429" type="jump" coverage="0%" />
+                    <condition number="444" type="jump" coverage="0%" />
+                    <condition number="494" type="jump" coverage="0%" />
+                    <condition number="502" type="jump" coverage="0%" />
+                    <condition number="547" type="jump" coverage="0%" />
+                    <condition number="569" type="jump" coverage="0%" />
+                    <condition number="577" type="jump" coverage="0%" />
+                    <condition number="615" type="jump" coverage="0%" />
+                    <condition number="632" type="jump" coverage="0%" />
+                    <condition number="682" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="89" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+                <condition number="30" type="jump" coverage="0%" />
+                <condition number="89" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="90" hits="0" branch="False" />
+            <line number="91" hits="0" branch="False" />
+            <line number="92" hits="0" branch="False" />
+            <line number="93" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="282" type="jump" coverage="0%" />
+                <condition number="285" type="jump" coverage="0%" />
+                <condition number="312" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="94" hits="0" branch="True" condition-coverage="0% (0/22)">
+              <conditions>
+                <condition number="405" type="jump" coverage="0%" />
+                <condition number="429" type="jump" coverage="0%" />
+                <condition number="444" type="jump" coverage="0%" />
+                <condition number="494" type="jump" coverage="0%" />
+                <condition number="502" type="jump" coverage="0%" />
+                <condition number="547" type="jump" coverage="0%" />
+                <condition number="569" type="jump" coverage="0%" />
+                <condition number="577" type="jump" coverage="0%" />
+                <condition number="615" type="jump" coverage="0%" />
+                <condition number="632" type="jump" coverage="0%" />
+                <condition number="682" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$Command/Get@101" filename="Command.fs" line-rate="0" branch-rate="0" complexity="36">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="0" complexity="36">
+              <lines>
+                <line number="102" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                    <condition number="30" type="jump" coverage="0%" />
+                    <condition number="89" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="103" hits="0" branch="False" />
+                <line number="104" hits="0" branch="False" />
+                <line number="105" hits="0" branch="False" />
+                <line number="106" hits="0" branch="False" />
+                <line number="107" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="317" type="jump" coverage="0%" />
+                    <condition number="320" type="jump" coverage="0%" />
+                    <condition number="347" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="108" hits="0" branch="True" condition-coverage="0% (0/24)">
+                  <conditions>
+                    <condition number="450" type="jump" coverage="0%" />
+                    <condition number="474" type="jump" coverage="0%" />
+                    <condition number="489" type="jump" coverage="0%" />
+                    <condition number="504" type="jump" coverage="0%" />
+                    <condition number="554" type="jump" coverage="0%" />
+                    <condition number="562" type="jump" coverage="0%" />
+                    <condition number="607" type="jump" coverage="0%" />
+                    <condition number="629" type="jump" coverage="0%" />
+                    <condition number="637" type="jump" coverage="0%" />
+                    <condition number="675" type="jump" coverage="0%" />
+                    <condition number="692" type="jump" coverage="0%" />
+                    <condition number="742" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="102" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+                <condition number="30" type="jump" coverage="0%" />
+                <condition number="89" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="103" hits="0" branch="False" />
+            <line number="104" hits="0" branch="False" />
+            <line number="105" hits="0" branch="False" />
+            <line number="106" hits="0" branch="False" />
+            <line number="107" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="317" type="jump" coverage="0%" />
+                <condition number="320" type="jump" coverage="0%" />
+                <condition number="347" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="108" hits="0" branch="True" condition-coverage="0% (0/24)">
+              <conditions>
+                <condition number="450" type="jump" coverage="0%" />
+                <condition number="474" type="jump" coverage="0%" />
+                <condition number="489" type="jump" coverage="0%" />
+                <condition number="504" type="jump" coverage="0%" />
+                <condition number="554" type="jump" coverage="0%" />
+                <condition number="562" type="jump" coverage="0%" />
+                <condition number="607" type="jump" coverage="0%" />
+                <condition number="629" type="jump" coverage="0%" />
+                <condition number="637" type="jump" coverage="0%" />
+                <condition number="675" type="jump" coverage="0%" />
+                <condition number="692" type="jump" coverage="0%" />
+                <condition number="742" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+          </lines>
+        </class>
+        <class name="MFoundation.RingArraySegmentEnumerator`1" filename="RingArraySegment.fs" line-rate="0.8181" branch-rate="0.5" complexity="4">
+          <methods>
+            <method name="get_Current" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="21" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="MoveNext" signature="()" line-rate="0.75" branch-rate="0.5" complexity="2">
+              <lines>
+                <line number="24" hits="79196" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="25" hits="0" branch="False" />
+                <line number="27" hits="79196" branch="False" />
+                <line number="28" hits="79196" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(T[],System.Int32,System.Int32)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="82106" branch="False" />
+                <line number="15" hits="82106" branch="False" />
+                <line number="16" hits="82106" branch="False" />
+                <line number="17" hits="82106" branch="False" />
+                <line number="18" hits="82106" branch="False" />
+                <line number="19" hits="82106" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="21" hits="0" branch="False" />
+            <line number="24" hits="79196" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="25" hits="0" branch="False" />
+            <line number="27" hits="79196" branch="False" />
+            <line number="28" hits="79196" branch="False" />
+            <line number="14" hits="82106" branch="False" />
+            <line number="15" hits="82106" branch="False" />
+            <line number="16" hits="82106" branch="False" />
+            <line number="17" hits="82106" branch="False" />
+            <line number="18" hits="82106" branch="False" />
+            <line number="19" hits="82106" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.RingArraySegmentEnumeratorRef`1" filename="RingArraySegment.fs" line-rate="0.5" branch-rate="1" complexity="6">
+          <methods>
+            <method name="System.Collections.IEnumerator.get_Current" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="34" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="System.Collections.Generic.IEnumerator&lt;'T&gt;.get_Current" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="35" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="System.Collections.IEnumerator.MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="36" hits="79196" branch="False" />
+              </lines>
+            </method>
+            <method name="System.IDisposable.Dispose" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="37" hits="82106" branch="False" />
+              </lines>
+            </method>
+            <method name="System.Collections.IEnumerator.Reset" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="38" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(MFoundation.RingArraySegmentEnumerator`1&lt;T&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="32" hits="82106" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="34" hits="0" branch="False" />
+            <line number="35" hits="0" branch="False" />
+            <line number="36" hits="79196" branch="False" />
+            <line number="37" hits="82106" branch="False" />
+            <line number="38" hits="0" branch="False" />
+            <line number="32" hits="82106" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.RingArraySegment`1" filename="RingArraySegment.fs" line-rate="0.7406999999999999" branch-rate="0.75" complexity="23">
+          <methods>
+            <method name="get_Count" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="43" hits="599543" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Item" signature="(System.Int32)" line-rate="0.6666" branch-rate="0.5" complexity="2">
+              <lines>
+                <line number="47" hits="370526" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="48" hits="0" branch="False" />
+                <line number="49" hits="370526" branch="False" />
+              </lines>
+            </method>
+            <method name="GetEnumerator" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="51" hits="82106" branch="False" />
+              </lines>
+            </method>
+            <method name="Equals" signature="(MFoundation.RingArraySegment`1&lt;T&gt;)" line-rate="1" branch-rate="0.875" complexity="8">
+              <lines>
+                <line number="54" hits="90964" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="14" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="55" hits="49584" branch="False" />
+                <line number="56" hits="41380" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="25" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="57" hits="20479" branch="False" />
+                <line number="59" hits="20901" branch="False" />
+                <line number="60" hits="20901" branch="False" />
+                <line number="61" hits="310767" branch="True" condition-coverage="75% (3/4)">
+                  <conditions>
+                    <condition number="97" type="jump" coverage="100%" />
+                    <condition number="81" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="62" hits="82688" branch="False" />
+                <line number="63" hits="82688" branch="False" />
+                <line number="64" hits="20901" branch="False" />
+              </lines>
+            </method>
+            <method name="Equals" signature="(System.Object)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="67" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="13" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="68" hits="0" branch="False" />
+                <line number="69" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="GetHashCode" signature="()" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="72" hits="264196" branch="False" />
+                <line number="73" hits="469346" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="14" type="jump" coverage="100%" />
+                    <condition number="45" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="74" hits="205150" branch="False" />
+                <line number="75" hits="264196" branch="False" />
+              </lines>
+            </method>
+            <method name="System.Collections.Generic.IReadOnlyCollection&lt;'T&gt;.get_Count" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="78" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="System.Collections.Generic.IReadOnlyList&lt;'T&gt;.get_Item" signature="(System.Int32)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="80" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="System.Collections.IEnumerable.GetEnumerator" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="81" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="System.Collections.Generic.IEnumerable&lt;'T&gt;.GetEnumerator" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="83" hits="82106" branch="False" />
+              </lines>
+            </method>
+            <method name="System.IEquatable&lt;MFoundation.RingArraySegment&lt;'T&gt;&gt;.Equals" signature="(MFoundation.RingArraySegment`1&lt;T&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="86" hits="90964" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="43" hits="599543" branch="False" />
+            <line number="47" hits="370526" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="8" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="48" hits="0" branch="False" />
+            <line number="49" hits="370526" branch="False" />
+            <line number="51" hits="82106" branch="False" />
+            <line number="54" hits="90964" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="14" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="55" hits="49584" branch="False" />
+            <line number="56" hits="41380" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="25" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="57" hits="20479" branch="False" />
+            <line number="59" hits="20901" branch="False" />
+            <line number="60" hits="20901" branch="False" />
+            <line number="61" hits="310767" branch="True" condition-coverage="75% (3/4)">
+              <conditions>
+                <condition number="97" type="jump" coverage="100%" />
+                <condition number="81" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="62" hits="82688" branch="False" />
+            <line number="63" hits="82688" branch="False" />
+            <line number="64" hits="20901" branch="False" />
+            <line number="67" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="13" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="68" hits="0" branch="False" />
+            <line number="69" hits="0" branch="False" />
+            <line number="72" hits="264196" branch="False" />
+            <line number="73" hits="469346" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="14" type="jump" coverage="100%" />
+                <condition number="45" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="74" hits="205150" branch="False" />
+            <line number="75" hits="264196" branch="False" />
+            <line number="78" hits="0" branch="False" />
+            <line number="80" hits="0" branch="False" />
+            <line number="81" hits="0" branch="False" />
+            <line number="83" hits="82106" branch="False" />
+            <line number="86" hits="90964" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.UndoStack`1" filename="UndoStack.fs" line-rate="1" branch-rate="0.9229999999999999" complexity="35">
+          <methods>
+            <method name="get_Capacity" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="26" hits="4225" branch="False" />
+              </lines>
+            </method>
+            <method name="get_UndoLength" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="28" hits="4225" branch="False" />
+              </lines>
+            </method>
+            <method name="get_RedoLength" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="30" hits="4225" branch="False" />
+              </lines>
+            </method>
+            <method name="get_UndoItems" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="33" hits="317924" branch="False" />
+                <line number="34" hits="317924" branch="False" />
+              </lines>
+            </method>
+            <method name="get_RedoItems" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="36" hits="218756" branch="False" />
+              </lines>
+            </method>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="39" hits="147372" branch="False" />
+                <line number="40" hits="147372" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="40" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="41" hits="147372" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="67" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="MovePrev" signature="()" line-rate="1" branch-rate="0.5" complexity="4">
+              <lines>
+                <line number="44" hits="33123" branch="False" />
+                <line number="45" hits="33123" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="42" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="46" hits="33123" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="74" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="Clear" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="49" hits="4913" branch="False" />
+                <line number="50" hits="4913" branch="False" />
+                <line number="51" hits="4913" branch="False" />
+              </lines>
+            </method>
+            <method name="PushUndo" signature="(T)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="54" hits="143145" branch="False" />
+                <line number="55" hits="143145" branch="False" />
+                <line number="56" hits="143145" branch="False" />
+              </lines>
+            </method>
+            <method name="PushUndoRange" signature="(System.Collections.Generic.IEnumerable`1&lt;T&gt;)" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="59" hits="213528" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="32" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="60" hits="143145" branch="False" />
+              </lines>
+            </method>
+            <method name="PopUndo" signature="()" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="63" hits="37349" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="7" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="64" hits="4226" branch="False" />
+                <line number="66" hits="33123" branch="False" />
+                <line number="67" hits="33123" branch="False" />
+              </lines>
+            </method>
+            <method name="PopRedo" signature="()" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="70" hits="8453" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="7" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="71" hits="4226" branch="False" />
+                <line number="73" hits="4227" branch="False" />
+                <line number="74" hits="4227" branch="False" />
+                <line number="75" hits="4227" branch="False" />
+              </lines>
+            </method>
+            <method name="PeakUndo" signature="()" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="78" hits="9139" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="7" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="79" hits="4226" branch="False" />
+                <line number="81" hits="4913" branch="False" />
+              </lines>
+            </method>
+            <method name="PeakRedo" signature="()" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="84" hits="9139" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="7" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="85" hits="4226" branch="False" />
+                <line number="87" hits="4913" branch="False" />
+              </lines>
+            </method>
+            <method name="Equals" signature="(MFoundation.UndoStack`1&lt;T&gt;)" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="89" hits="90964" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="17" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="Equals" signature="(System.Object)" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="92" hits="70275" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="93" hits="70274" branch="False" />
+                <line number="94" hits="1" branch="False" />
+              </lines>
+            </method>
+            <method name="GetHashCode" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="96" hits="132098" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(T[],System.Int32,System.Int32,System.Int32)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="331978" branch="False" />
+                <line number="9" hits="331978" branch="False" />
+                <line number="10" hits="331978" branch="False" />
+                <line number="11" hits="331978" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Int32)" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="14" hits="4291" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="3" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="15" hits="65" branch="False" />
+                <line number="16" hits="4226" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Int32,T[],T[])" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="19" hits="327817" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="9" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="20" hits="65" branch="False" />
+                <line number="21" hits="327752" branch="False" />
+                <line number="22" hits="327752" branch="False" />
+                <line number="23" hits="327752" branch="False" />
+                <line number="24" hits="327752" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="26" hits="4225" branch="False" />
+            <line number="28" hits="4225" branch="False" />
+            <line number="30" hits="4225" branch="False" />
+            <line number="33" hits="317924" branch="False" />
+            <line number="34" hits="317924" branch="False" />
+            <line number="36" hits="218756" branch="False" />
+            <line number="39" hits="147372" branch="False" />
+            <line number="40" hits="147372" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="40" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="41" hits="147372" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="67" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="44" hits="33123" branch="False" />
+            <line number="45" hits="33123" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="42" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="46" hits="33123" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="74" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="49" hits="4913" branch="False" />
+            <line number="50" hits="4913" branch="False" />
+            <line number="51" hits="4913" branch="False" />
+            <line number="54" hits="143145" branch="False" />
+            <line number="55" hits="143145" branch="False" />
+            <line number="56" hits="143145" branch="False" />
+            <line number="59" hits="213528" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="32" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="60" hits="143145" branch="False" />
+            <line number="63" hits="37349" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="7" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="64" hits="4226" branch="False" />
+            <line number="66" hits="33123" branch="False" />
+            <line number="67" hits="33123" branch="False" />
+            <line number="70" hits="8453" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="7" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="71" hits="4226" branch="False" />
+            <line number="73" hits="4227" branch="False" />
+            <line number="74" hits="4227" branch="False" />
+            <line number="75" hits="4227" branch="False" />
+            <line number="78" hits="9139" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="7" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="79" hits="4226" branch="False" />
+            <line number="81" hits="4913" branch="False" />
+            <line number="84" hits="9139" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="7" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="85" hits="4226" branch="False" />
+            <line number="87" hits="4913" branch="False" />
+            <line number="89" hits="90964" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="17" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="92" hits="70275" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="10" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="93" hits="70274" branch="False" />
+            <line number="94" hits="1" branch="False" />
+            <line number="96" hits="132098" branch="False" />
+            <line number="8" hits="331978" branch="False" />
+            <line number="9" hits="331978" branch="False" />
+            <line number="10" hits="331978" branch="False" />
+            <line number="11" hits="331978" branch="False" />
+            <line number="14" hits="4291" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="3" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="15" hits="65" branch="False" />
+            <line number="16" hits="4226" branch="False" />
+            <line number="19" hits="327817" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="9" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="20" hits="65" branch="False" />
+            <line number="21" hits="327752" branch="False" />
+            <line number="22" hits="327752" branch="False" />
+            <line number="23" hits="327752" branch="False" />
+            <line number="24" hits="327752" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.InjectionAttribute" filename="DependencyInjection.fs" line-rate="1" branch-rate="1" complexity="4">
+          <methods>
+            <method name="get_InterfaceType" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="16" hits="8" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Priority" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="18" hits="8" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Type,System.UInt32)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="4" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Type)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="4" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="16" hits="8" branch="False" />
+            <line number="18" hits="8" branch="False" />
+            <line number="12" hits="4" branch="False" />
+            <line number="14" hits="4" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.SingltonAttribute" filename="DependencyInjection.fs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="23" hits="2" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="23" hits="2" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.InjectionNotAssignableException" filename="DependencyInjection.fs" line-rate="0" branch-rate="1" complexity="3">
+          <methods>
+            <method name="get_InterfaceType" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="28" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ConcreteType" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="29" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Type,System.Type)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="27" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="28" hits="0" branch="False" />
+            <line number="29" hits="0" branch="False" />
+            <line number="27" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.AmbiguousInjectionException" filename="DependencyInjection.fs" line-rate="0" branch-rate="1" complexity="4">
+          <methods>
+            <method name="get_InterfaceType" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="36" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ConcreteType1" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="37" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ConcreteType2" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="38" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Type,System.Type,System.Type)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="33" hits="0" branch="False" />
+                <line number="34" hits="0" branch="False" />
+                <line number="35" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="36" hits="0" branch="False" />
+            <line number="37" hits="0" branch="False" />
+            <line number="38" hits="0" branch="False" />
+            <line number="33" hits="0" branch="False" />
+            <line number="34" hits="0" branch="False" />
+            <line number="35" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.DependenlyInjectionExtensions" filename="DependencyInjection.fs" line-rate="0.88" branch-rate="1" complexity="3">
+          <methods>
+            <method name="AddTransfer" signature="(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.Type,System.Type)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="46" hits="4" branch="False" />
+              </lines>
+            </method>
+            <method name="RegisterDependencyInjections" signature="(Microsoft.Extensions.Hosting.IHostBuilder,System.UInt32,System.Reflection.Assembly[])" line-rate="0.8695" branch-rate="1" complexity="1">
+              <lines>
+                <line number="50" hits="1" branch="False" />
+                <line number="51" hits="1" branch="False" />
+                <line number="52" hits="3" branch="False" />
+                <line number="53" hits="482" branch="False" />
+                <line number="54" hits="1444" branch="False" />
+                <line number="55" hits="4" branch="False" />
+                <line number="56" hits="4" branch="False" />
+                <line number="57" hits="4" branch="False" />
+                <line number="58" hits="8" branch="False" />
+                <line number="59" hits="4" branch="False" />
+                <line number="60" hits="0" branch="False" />
+                <line number="61" hits="0" branch="False" />
+                <line number="62" hits="4" branch="False" />
+                <line number="63" hits="4" branch="False" />
+                <line number="64" hits="1" branch="False" />
+                <line number="65" hits="7" branch="False" />
+                <line number="66" hits="4" branch="False" />
+                <line number="67" hits="0" branch="False" />
+                <line number="68" hits="4" branch="False" />
+                <line number="69" hits="2" branch="False" />
+                <line number="70" hits="1" branch="False" />
+                <line number="71" hits="2" branch="False" />
+                <line number="72" hits="1" branch="False" />
+              </lines>
+            </method>
+            <method name="RegisterDependencyInjections" signature="(Microsoft.Extensions.Hosting.IHostBuilder,System.Reflection.Assembly[])" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="76" hits="1" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="46" hits="4" branch="False" />
+            <line number="50" hits="1" branch="False" />
+            <line number="51" hits="1" branch="False" />
+            <line number="52" hits="3" branch="False" />
+            <line number="53" hits="482" branch="False" />
+            <line number="54" hits="1444" branch="False" />
+            <line number="55" hits="4" branch="False" />
+            <line number="56" hits="4" branch="False" />
+            <line number="57" hits="4" branch="False" />
+            <line number="58" hits="8" branch="False" />
+            <line number="59" hits="4" branch="False" />
+            <line number="60" hits="0" branch="False" />
+            <line number="61" hits="0" branch="False" />
+            <line number="62" hits="4" branch="False" />
+            <line number="63" hits="4" branch="False" />
+            <line number="64" hits="1" branch="False" />
+            <line number="65" hits="7" branch="False" />
+            <line number="66" hits="4" branch="False" />
+            <line number="67" hits="0" branch="False" />
+            <line number="68" hits="4" branch="False" />
+            <line number="69" hits="2" branch="False" />
+            <line number="70" hits="1" branch="False" />
+            <line number="71" hits="2" branch="False" />
+            <line number="72" hits="1" branch="False" />
+            <line number="76" hits="1" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$DependencyInjection/RegisterDependencyInjections@50" filename="DependencyInjection.fs" line-rate="1" branch-rate="0.75" complexity="24">
+          <methods />
+          <lines />
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$File/ReadJson@36" filename="File.fs" line-rate="0" branch-rate="0" complexity="32">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="0" complexity="32">
+              <lines>
+                <line number="37" hits="0" branch="True" condition-coverage="0% (0/8)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                    <condition number="30" type="jump" coverage="0%" />
+                    <condition number="68" type="jump" coverage="0%" />
+                    <condition number="141" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="38" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="224" type="jump" coverage="0%" />
+                    <condition number="227" type="jump" coverage="0%" />
+                    <condition number="254" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="39" hits="0" branch="True" condition-coverage="0% (0/18)">
+                  <conditions>
+                    <condition number="332" type="jump" coverage="0%" />
+                    <condition number="391" type="jump" coverage="0%" />
+                    <condition number="399" type="jump" coverage="0%" />
+                    <condition number="444" type="jump" coverage="0%" />
+                    <condition number="466" type="jump" coverage="0%" />
+                    <condition number="474" type="jump" coverage="0%" />
+                    <condition number="512" type="jump" coverage="0%" />
+                    <condition number="529" type="jump" coverage="0%" />
+                    <condition number="579" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="37" hits="0" branch="True" condition-coverage="0% (0/8)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+                <condition number="30" type="jump" coverage="0%" />
+                <condition number="68" type="jump" coverage="0%" />
+                <condition number="141" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="38" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="224" type="jump" coverage="0%" />
+                <condition number="227" type="jump" coverage="0%" />
+                <condition number="254" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="39" hits="0" branch="True" condition-coverage="0% (0/18)">
+              <conditions>
+                <condition number="332" type="jump" coverage="0%" />
+                <condition number="391" type="jump" coverage="0%" />
+                <condition number="399" type="jump" coverage="0%" />
+                <condition number="444" type="jump" coverage="0%" />
+                <condition number="466" type="jump" coverage="0%" />
+                <condition number="474" type="jump" coverage="0%" />
+                <condition number="512" type="jump" coverage="0%" />
+                <condition number="529" type="jump" coverage="0%" />
+                <condition number="579" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$File/WriteJson@49" filename="File.fs" line-rate="0" branch-rate="0" complexity="32">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="0" complexity="32">
+              <lines>
+                <line number="50" hits="0" branch="True" condition-coverage="0% (0/4)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                    <condition number="30" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="51" hits="0" branch="True" condition-coverage="0% (0/4)">
+                  <conditions>
+                    <condition number="87" type="jump" coverage="0%" />
+                    <condition number="160" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="52" hits="0" branch="True" condition-coverage="0% (0/24)">
+                  <conditions>
+                    <condition number="249" type="jump" coverage="0%" />
+                    <condition number="252" type="jump" coverage="0%" />
+                    <condition number="279" type="jump" coverage="0%" />
+                    <condition number="346" type="jump" coverage="0%" />
+                    <condition number="405" type="jump" coverage="0%" />
+                    <condition number="413" type="jump" coverage="0%" />
+                    <condition number="458" type="jump" coverage="0%" />
+                    <condition number="480" type="jump" coverage="0%" />
+                    <condition number="488" type="jump" coverage="0%" />
+                    <condition number="526" type="jump" coverage="0%" />
+                    <condition number="543" type="jump" coverage="0%" />
+                    <condition number="593" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="50" hits="0" branch="True" condition-coverage="0% (0/4)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+                <condition number="30" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="51" hits="0" branch="True" condition-coverage="0% (0/4)">
+              <conditions>
+                <condition number="87" type="jump" coverage="0%" />
+                <condition number="160" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="52" hits="0" branch="True" condition-coverage="0% (0/24)">
+              <conditions>
+                <condition number="249" type="jump" coverage="0%" />
+                <condition number="252" type="jump" coverage="0%" />
+                <condition number="279" type="jump" coverage="0%" />
+                <condition number="346" type="jump" coverage="0%" />
+                <condition number="405" type="jump" coverage="0%" />
+                <condition number="413" type="jump" coverage="0%" />
+                <condition number="458" type="jump" coverage="0%" />
+                <condition number="480" type="jump" coverage="0%" />
+                <condition number="488" type="jump" coverage="0%" />
+                <condition number="526" type="jump" coverage="0%" />
+                <condition number="543" type="jump" coverage="0%" />
+                <condition number="593" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$File/ReadUtf8Text@58" filename="File.fs" line-rate="0" branch-rate="0" complexity="16">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="0" complexity="16">
+              <lines>
+                <line number="58" hits="0" branch="True" condition-coverage="0% (0/16)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                    <condition number="30" type="jump" coverage="0%" />
+                    <condition number="102" type="jump" coverage="0%" />
+                    <condition number="105" type="jump" coverage="0%" />
+                    <condition number="132" type="jump" coverage="0%" />
+                    <condition number="202" type="jump" coverage="0%" />
+                    <condition number="228" type="jump" coverage="0%" />
+                    <condition number="278" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="58" hits="0" branch="True" condition-coverage="0% (0/16)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+                <condition number="30" type="jump" coverage="0%" />
+                <condition number="102" type="jump" coverage="0%" />
+                <condition number="105" type="jump" coverage="0%" />
+                <condition number="132" type="jump" coverage="0%" />
+                <condition number="202" type="jump" coverage="0%" />
+                <condition number="228" type="jump" coverage="0%" />
+                <condition number="278" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$File/WriteUtf8Text@63" filename="File.fs" line-rate="0" branch-rate="0" complexity="16">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="0" complexity="16">
+              <lines>
+                <line number="63" hits="0" branch="True" condition-coverage="0% (0/16)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                    <condition number="30" type="jump" coverage="0%" />
+                    <condition number="103" type="jump" coverage="0%" />
+                    <condition number="106" type="jump" coverage="0%" />
+                    <condition number="133" type="jump" coverage="0%" />
+                    <condition number="200" type="jump" coverage="0%" />
+                    <condition number="226" type="jump" coverage="0%" />
+                    <condition number="276" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="63" hits="0" branch="True" condition-coverage="0% (0/16)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+                <condition number="30" type="jump" coverage="0%" />
+                <condition number="103" type="jump" coverage="0%" />
+                <condition number="106" type="jump" coverage="0%" />
+                <condition number="133" type="jump" coverage="0%" />
+                <condition number="200" type="jump" coverage="0%" />
+                <condition number="226" type="jump" coverage="0%" />
+                <condition number="276" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+          </lines>
+        </class>
+        <class name="MFoundation.IO" filename="IOModule.fs" line-rate="0.6" branch-rate="1" complexity="5">
+          <methods>
+            <method name="Wait" signature="(System.Threading.Tasks.ValueTask`1&lt;Microsoft.FSharp.Core.FSharpResult`2&lt;T,Error&gt;&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="6" hits="1367" branch="False" />
+              </lines>
+            </method>
+            <method name="WaitIngore" signature="(System.Threading.Tasks.ValueTask`1&lt;Microsoft.FSharp.Core.FSharpResult`2&lt;T,Error&gt;&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="9" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="WrapError" signature="(System.Threading.Tasks.ValueTask`1&lt;Microsoft.FSharp.Core.FSharpResult`2&lt;T,Error1&gt;&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Ok" signature="(T)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="18" hits="195" branch="False" />
+              </lines>
+            </method>
+            <method name="Error" signature="(Error)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="21" hits="131" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="6" hits="1367" branch="False" />
+            <line number="9" hits="0" branch="False" />
+            <line number="12" hits="0" branch="False" />
+            <line number="18" hits="195" branch="False" />
+            <line number="21" hits="131" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.IO/WrapError@12" filename="IOModule.fs" line-rate="0" branch-rate="0" complexity="20">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="0" complexity="20">
+              <lines>
+                <line number="13" hits="0" branch="True" condition-coverage="0% (0/14)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                    <condition number="28" type="jump" coverage="0%" />
+                    <condition number="81" type="jump" coverage="0%" />
+                    <condition number="84" type="jump" coverage="0%" />
+                    <condition number="111" type="jump" coverage="0%" />
+                    <condition number="141" type="jump" coverage="0%" />
+                    <condition number="161" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="14" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="264" type="jump" coverage="0%" />
+                    <condition number="282" type="jump" coverage="0%" />
+                    <condition number="332" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="13" hits="0" branch="True" condition-coverage="0% (0/14)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+                <condition number="28" type="jump" coverage="0%" />
+                <condition number="81" type="jump" coverage="0%" />
+                <condition number="84" type="jump" coverage="0%" />
+                <condition number="111" type="jump" coverage="0%" />
+                <condition number="141" type="jump" coverage="0%" />
+                <condition number="161" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="14" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="264" type="jump" coverage="0%" />
+                <condition number="282" type="jump" coverage="0%" />
+                <condition number="332" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+          </lines>
+        </class>
+        <class name="MFoundation.IO/WrapError@12-1" filename="IOModule.fs" line-rate="1" branch-rate="0" complexity="2">
+          <methods />
+          <lines />
+        </class>
+        <class name="MFoundation.Result" filename="ResultModule.fs" line-rate="0" branch-rate="0" complexity="10">
+          <methods>
+            <method name="ForceOk" signature="(Microsoft.FSharp.Core.FSharpResult`2&lt;Ok,Error&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="5" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="6" hits="0" branch="False" />
+                <line number="7" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="FromOption" signature="(Microsoft.FSharp.Core.FSharpOption`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="11" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="3" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="12" hits="0" branch="False" />
+                <line number="13" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="FromValueOption" signature="(Microsoft.FSharp.Core.FSharpValueOption`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="17" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="18" hits="0" branch="False" />
+                <line number="19" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="WrapError" signature="(Microsoft.FSharp.Core.FSharpResult`2&lt;Ok,Error1&gt;)" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="23" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="24" hits="0" branch="False" />
+                <line number="25" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="38" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="5" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="6" hits="0" branch="False" />
+            <line number="7" hits="0" branch="False" />
+            <line number="11" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="3" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="12" hits="0" branch="False" />
+            <line number="13" hits="0" branch="False" />
+            <line number="17" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="18" hits="0" branch="False" />
+            <line number="19" hits="0" branch="False" />
+            <line number="23" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="24" hits="0" branch="False" />
+            <line number="25" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="38" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+          </lines>
+        </class>
+        <class name="MFoundation.List" filename="ListModule.fs" line-rate="0" branch-rate="0" complexity="18">
+          <methods>
+            <method name="Choose" signature="(Microsoft.FSharp.Core.FSharpFunc`2&lt;T,Microsoft.FSharp.Core.FSharpValueOption`1&lt;U&gt;&gt;,Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="4" hits="0" branch="False" />
+                <line number="5" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="68" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="6" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="35" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="7" hits="0" branch="False" />
+                <line number="8" hits="0" branch="False" />
+                <line number="9" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Choose" signature="(Microsoft.FSharp.Core.FSharpFunc`2&lt;T,Microsoft.FSharp.Core.FSharpResult`2&lt;U,Error&gt;&gt;,Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="12" hits="0" branch="False" />
+                <line number="13" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="68" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="14" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="35" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="15" hits="0" branch="False" />
+                <line number="16" hits="0" branch="False" />
+                <line number="17" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ValueTryHead" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="21" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="22" hits="0" branch="False" />
+                <line number="23" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ValueTryFind" signature="(Microsoft.FSharp.Core.FSharpFunc`2&lt;T,System.Boolean&gt;,Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="27" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="28" hits="0" branch="False" />
+                <line number="29" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="26" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="30" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ValueTryPick" signature="(Microsoft.FSharp.Core.FSharpFunc`2&lt;T,Microsoft.FSharp.Core.FSharpValueOption`1&lt;U&gt;&gt;,Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="34" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="35" hits="0" branch="False" />
+                <line number="37" hits="0" branch="False" />
+                <line number="38" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="51" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="4" hits="0" branch="False" />
+            <line number="5" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="68" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="6" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="35" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="7" hits="0" branch="False" />
+            <line number="8" hits="0" branch="False" />
+            <line number="9" hits="0" branch="False" />
+            <line number="12" hits="0" branch="False" />
+            <line number="13" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="68" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="14" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="35" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="15" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="17" hits="0" branch="False" />
+            <line number="21" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="8" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="22" hits="0" branch="False" />
+            <line number="23" hits="0" branch="False" />
+            <line number="27" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="8" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="28" hits="0" branch="False" />
+            <line number="29" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="26" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="30" hits="0" branch="False" />
+            <line number="34" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="8" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="35" hits="0" branch="False" />
+            <line number="37" hits="0" branch="False" />
+            <line number="38" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="51" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+          </lines>
+        </class>
+        <class name="MFoundation.Seq" filename="SeqModule.fs" line-rate="0" branch-rate="0" complexity="33">
+          <methods>
+            <method name="AsArray" signature="(System.Collections.Generic.IEnumerable`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="5" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="6" hits="0" branch="False" />
+                <line number="7" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="AsList" signature="(System.Collections.Generic.IEnumerable`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="11" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="12" hits="0" branch="False" />
+                <line number="13" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Choose" signature="(Microsoft.FSharp.Core.FSharpFunc`2&lt;T,Microsoft.FSharp.Core.FSharpValueOption`1&lt;U&gt;&gt;,System.Collections.Generic.IEnumerable`1&lt;T&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="16" hits="0" branch="False" />
+                <line number="17" hits="0" branch="False" />
+                <line number="18" hits="0" branch="False" />
+                <line number="19" hits="0" branch="False" />
+                <line number="20" hits="0" branch="False" />
+                <line number="21" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Choose" signature="(Microsoft.FSharp.Core.FSharpFunc`2&lt;T,Microsoft.FSharp.Core.FSharpResult`2&lt;U,Error&gt;&gt;,System.Collections.Generic.IEnumerable`1&lt;T&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="24" hits="0" branch="False" />
+                <line number="25" hits="0" branch="False" />
+                <line number="26" hits="0" branch="False" />
+                <line number="27" hits="0" branch="False" />
+                <line number="28" hits="0" branch="False" />
+                <line number="29" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ValueIndexed" signature="(System.Collections.Generic.IEnumerable`1&lt;T&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="32" hits="0" branch="False" />
+                <line number="33" hits="0" branch="False" />
+                <line number="34" hits="0" branch="False" />
+                <line number="35" hits="0" branch="False" />
+                <line number="36" hits="0" branch="False" />
+                <line number="37" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ValueTryFind" signature="(Microsoft.FSharp.Core.FSharpFunc`2&lt;T,System.Boolean&gt;,System.Collections.Generic.IEnumerable`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="6">
+              <lines>
+                <line number="41" hits="0" branch="False" />
+                <line number="42" hits="0" branch="False" />
+                <line number="43" hits="0" branch="True" condition-coverage="0% (0/4)">
+                  <conditions>
+                    <condition number="64" type="jump" coverage="0%" />
+                    <condition number="51" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="44" hits="0" branch="False" />
+                <line number="45" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="30" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="46" hits="0" branch="False" />
+                <line number="47" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ValueTryPick" signature="(Microsoft.FSharp.Core.FSharpFunc`2&lt;T,Microsoft.FSharp.Core.FSharpValueOption`1&lt;U&gt;&gt;,System.Collections.Generic.IEnumerable`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="51" hits="0" branch="False" />
+                <line number="52" hits="0" branch="False" />
+                <line number="53" hits="0" branch="True" condition-coverage="0% (0/4)">
+                  <conditions>
+                    <condition number="49" type="jump" coverage="0%" />
+                    <condition number="36" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="54" hits="0" branch="False" />
+                <line number="55" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Switch" signature="(System.Collections.Generic.IEnumerable`1&lt;Microsoft.FSharp.Core.FSharpValueOption`1&lt;T&gt;&gt;)" line-rate="0" branch-rate="0" complexity="8">
+              <lines>
+                <line number="59" hits="0" branch="False" />
+                <line number="60" hits="0" branch="False" />
+                <line number="61" hits="0" branch="False" />
+                <line number="62" hits="0" branch="True" condition-coverage="0% (0/4)">
+                  <conditions>
+                    <condition number="80" type="jump" coverage="0%" />
+                    <condition number="67" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="63" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="33" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="64" hits="0" branch="False" />
+                <line number="65" hits="0" branch="False" />
+                <line number="66" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="84" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="Switch" signature="(System.Collections.Generic.IEnumerable`1&lt;Microsoft.FSharp.Core.FSharpResult`2&lt;Ok,Error&gt;&gt;)" line-rate="0" branch-rate="0" complexity="8">
+              <lines>
+                <line number="70" hits="0" branch="False" />
+                <line number="71" hits="0" branch="False" />
+                <line number="72" hits="0" branch="False" />
+                <line number="73" hits="0" branch="True" condition-coverage="0% (0/4)">
+                  <conditions>
+                    <condition number="100" type="jump" coverage="0%" />
+                    <condition number="87" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="74" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="37" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="75" hits="0" branch="False" />
+                <line number="76" hits="0" branch="False" />
+                <line number="77" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="113" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="78" hits="0" branch="False" />
+                <line number="79" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="5" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="6" hits="0" branch="False" />
+            <line number="7" hits="0" branch="False" />
+            <line number="11" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="10" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="12" hits="0" branch="False" />
+            <line number="13" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="17" hits="0" branch="False" />
+            <line number="18" hits="0" branch="False" />
+            <line number="19" hits="0" branch="False" />
+            <line number="20" hits="0" branch="False" />
+            <line number="21" hits="0" branch="False" />
+            <line number="24" hits="0" branch="False" />
+            <line number="25" hits="0" branch="False" />
+            <line number="26" hits="0" branch="False" />
+            <line number="27" hits="0" branch="False" />
+            <line number="28" hits="0" branch="False" />
+            <line number="29" hits="0" branch="False" />
+            <line number="32" hits="0" branch="False" />
+            <line number="33" hits="0" branch="False" />
+            <line number="34" hits="0" branch="False" />
+            <line number="35" hits="0" branch="False" />
+            <line number="36" hits="0" branch="False" />
+            <line number="37" hits="0" branch="False" />
+            <line number="41" hits="0" branch="False" />
+            <line number="42" hits="0" branch="False" />
+            <line number="43" hits="0" branch="True" condition-coverage="0% (0/4)">
+              <conditions>
+                <condition number="64" type="jump" coverage="0%" />
+                <condition number="51" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="44" hits="0" branch="False" />
+            <line number="45" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="30" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="46" hits="0" branch="False" />
+            <line number="47" hits="0" branch="False" />
+            <line number="51" hits="0" branch="False" />
+            <line number="52" hits="0" branch="False" />
+            <line number="53" hits="0" branch="True" condition-coverage="0% (0/4)">
+              <conditions>
+                <condition number="49" type="jump" coverage="0%" />
+                <condition number="36" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="54" hits="0" branch="False" />
+            <line number="55" hits="0" branch="False" />
+            <line number="59" hits="0" branch="False" />
+            <line number="60" hits="0" branch="False" />
+            <line number="61" hits="0" branch="False" />
+            <line number="62" hits="0" branch="True" condition-coverage="0% (0/4)">
+              <conditions>
+                <condition number="80" type="jump" coverage="0%" />
+                <condition number="67" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="63" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="33" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="64" hits="0" branch="False" />
+            <line number="65" hits="0" branch="False" />
+            <line number="66" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="84" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="70" hits="0" branch="False" />
+            <line number="71" hits="0" branch="False" />
+            <line number="72" hits="0" branch="False" />
+            <line number="73" hits="0" branch="True" condition-coverage="0% (0/4)">
+              <conditions>
+                <condition number="100" type="jump" coverage="0%" />
+                <condition number="87" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="74" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="37" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="75" hits="0" branch="False" />
+            <line number="76" hits="0" branch="False" />
+            <line number="77" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="113" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="78" hits="0" branch="False" />
+            <line number="79" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="MFoundation.Seq/Choose@17" filename="SeqModule.fs" line-rate="1" branch-rate="0" complexity="8">
+          <methods />
+          <lines />
+        </class>
+        <class name="MFoundation.Seq/Choose@25-1" filename="SeqModule.fs" line-rate="1" branch-rate="0" complexity="8">
+          <methods />
+          <lines />
+        </class>
+        <class name="MFoundation.Seq/ValueIndexed@33" filename="SeqModule.fs" line-rate="1" branch-rate="0" complexity="6">
+          <methods />
+          <lines />
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$MFoundation.Operators" filename="Operators.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name=".cctor" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="4" hits="0" branch="False" />
+                <line number="5" hits="0" branch="False" />
+                <line number="7" hits="0" branch="False" />
+                <line number="8" hits="0" branch="False" />
+                <line number="10" hits="0" branch="False" />
+                <line number="11" hits="0" branch="False" />
+                <line number="13" hits="0" branch="False" />
+                <line number="14" hits="0" branch="False" />
+                <line number="16" hits="0" branch="False" />
+                <line number="17" hits="0" branch="False" />
+                <line number="19" hits="0" branch="False" />
+                <line number="20" hits="0" branch="False" />
+                <line number="22" hits="0" branch="False" />
+                <line number="23" hits="0" branch="False" />
+                <line number="25" hits="0" branch="False" />
+                <line number="26" hits="0" branch="False" />
+                <line number="28" hits="0" branch="False" />
+                <line number="29" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="4" hits="0" branch="False" />
+            <line number="5" hits="0" branch="False" />
+            <line number="7" hits="0" branch="False" />
+            <line number="8" hits="0" branch="False" />
+            <line number="10" hits="0" branch="False" />
+            <line number="11" hits="0" branch="False" />
+            <line number="13" hits="0" branch="False" />
+            <line number="14" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="17" hits="0" branch="False" />
+            <line number="19" hits="0" branch="False" />
+            <line number="20" hits="0" branch="False" />
+            <line number="22" hits="0" branch="False" />
+            <line number="23" hits="0" branch="False" />
+            <line number="25" hits="0" branch="False" />
+            <line number="26" hits="0" branch="False" />
+            <line number="28" hits="0" branch="False" />
+            <line number="29" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/Bind@7" filename="ListBuilder.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;U&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="7" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="7" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/Bind@10-1" filename="ListBuilder.fs" line-rate="0" branch-rate="0" complexity="2">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;U&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="11" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="12" hits="0" branch="False" />
+                <line number="13" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="11" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="12" hits="0" branch="False" />
+            <line number="13" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/Bind@16-2" filename="ListBuilder.fs" line-rate="0" branch-rate="0" complexity="2">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;U&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="17" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="18" hits="0" branch="False" />
+                <line number="19" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="17" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="8" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="18" hits="0" branch="False" />
+            <line number="19" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/Bind@22-3" filename="ListBuilder.fs" line-rate="0" branch-rate="0" complexity="2">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;U&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="23" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="24" hits="0" branch="False" />
+                <line number="25" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="23" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="24" hits="0" branch="False" />
+            <line number="25" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/Yield@27" filename="ListBuilder.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="27" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="27" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/YieldFrom@29" filename="ListBuilder.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="29" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="29" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/YieldFrom@32-1" filename="ListBuilder.fs" line-rate="0" branch-rate="0" complexity="2">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="33" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="34" hits="0" branch="False" />
+                <line number="35" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="33" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="34" hits="0" branch="False" />
+            <line number="35" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/YieldFrom@38-2" filename="ListBuilder.fs" line-rate="0" branch-rate="0" complexity="2">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="39" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="40" hits="0" branch="False" />
+                <line number="41" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="39" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="8" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="40" hits="0" branch="False" />
+            <line number="41" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/YieldFrom@44-3" filename="ListBuilder.fs" line-rate="0" branch-rate="0" complexity="2">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="45" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="46" hits="0" branch="False" />
+                <line number="47" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="45" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="46" hits="0" branch="False" />
+            <line number="47" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/Zero@49" filename="ListBuilder.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="49" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="49" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/Combine@52" filename="ListBuilder.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="52" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="52" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$ListBuilder/Run@60" filename="ListBuilder.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Collections.FSharpList`1&lt;T&gt;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="60" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="60" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$IOCatchBuilder/resumptionInfo@19-1" filename="IOCatchBuilder.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Core.CompilerServices.ResumableStateMachine`1&lt;MFoundation.IOBuilderTypes/IOStateMachineData`2&lt;T,Error&gt;&gt;&amp;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="19" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="19" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$IOCatchBuilder/resumptionInfo@19" filename="IOCatchBuilder.fs" line-rate="0" branch-rate="0" complexity="9">
+          <methods>
+            <method name="MoveNext" signature="(Microsoft.FSharp.Core.CompilerServices.ResumableStateMachine`1&lt;MFoundation.IOBuilderTypes/IOStateMachineData`2&lt;T,Error&gt;&gt;&amp;)" line-rate="0" branch-rate="0" complexity="8">
+              <lines>
+                <line number="21" hits="0" branch="False" />
+                <line number="22" hits="0" branch="False" />
+                <line number="23" hits="0" branch="False" />
+                <line number="24" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="31" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="25" hits="0" branch="False" />
+                <line number="27" hits="0" branch="False" />
+                <line number="28" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="88" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="29" hits="0" branch="False" />
+                <line number="30" hits="0" branch="False" />
+                <line number="31" hits="0" branch="False" />
+                <line number="32" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="143" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="33" hits="0" branch="False" />
+                <line number="34" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="162" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="SetStateMachine" signature="(Microsoft.FSharp.Core.CompilerServices.ResumableStateMachine`1&lt;MFoundation.IOBuilderTypes/IOStateMachineData`2&lt;T,Error&gt;&gt;&amp;,System.Runtime.CompilerServices.IAsyncStateMachine)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="36" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="21" hits="0" branch="False" />
+            <line number="22" hits="0" branch="False" />
+            <line number="23" hits="0" branch="False" />
+            <line number="24" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="31" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="25" hits="0" branch="False" />
+            <line number="27" hits="0" branch="False" />
+            <line number="28" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="88" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="29" hits="0" branch="False" />
+            <line number="30" hits="0" branch="False" />
+            <line number="31" hits="0" branch="False" />
+            <line number="32" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="143" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="33" hits="0" branch="False" />
+            <line number="34" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="162" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="36" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$IOBuilder/resumptionInfo@18-1" filename="IOBuilder.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Core.CompilerServices.ResumableStateMachine`1&lt;MFoundation.IOBuilderTypes/IOStateMachineData`2&lt;T,Error&gt;&gt;&amp;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="18" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="18" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$IOBuilder/resumptionInfo@18" filename="IOBuilder.fs" line-rate="0" branch-rate="0" complexity="7">
+          <methods>
+            <method name="MoveNext" signature="(Microsoft.FSharp.Core.CompilerServices.ResumableStateMachine`1&lt;MFoundation.IOBuilderTypes/IOStateMachineData`2&lt;T,Error&gt;&gt;&amp;)" line-rate="0" branch-rate="0" complexity="6">
+              <lines>
+                <line number="20" hits="0" branch="False" />
+                <line number="21" hits="0" branch="False" />
+                <line number="22" hits="0" branch="False" />
+                <line number="23" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="31" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="24" hits="0" branch="False" />
+                <line number="26" hits="0" branch="False" />
+                <line number="27" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="88" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="28" hits="0" branch="False" />
+                <line number="29" hits="0" branch="False" />
+                <line number="30" hits="0" branch="False" />
+                <line number="31" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="143" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="32" hits="0" branch="False" />
+                <line number="35" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="SetStateMachine" signature="(Microsoft.FSharp.Core.CompilerServices.ResumableStateMachine`1&lt;MFoundation.IOBuilderTypes/IOStateMachineData`2&lt;T,Error&gt;&gt;&amp;,System.Runtime.CompilerServices.IAsyncStateMachine)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="37" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="20" hits="0" branch="False" />
+            <line number="21" hits="0" branch="False" />
+            <line number="22" hits="0" branch="False" />
+            <line number="23" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="31" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="24" hits="0" branch="False" />
+            <line number="26" hits="0" branch="False" />
+            <line number="27" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="88" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="28" hits="0" branch="False" />
+            <line number="29" hits="0" branch="False" />
+            <line number="30" hits="0" branch="False" />
+            <line number="31" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="143" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="32" hits="0" branch="False" />
+            <line number="35" hits="0" branch="False" />
+            <line number="37" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$IOBuilder/TryWith@73" filename="IOBuilder.fs" line-rate="0" branch-rate="0" complexity="4">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Core.CompilerServices.ResumableStateMachine`1&lt;MFoundation.IOBuilderTypes/IOStateMachineData`2&lt;Ok,Error&gt;&gt;&amp;)" line-rate="0" branch-rate="0" complexity="4">
+              <lines>
+                <line number="74" hits="0" branch="False" />
+                <line number="75" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="77" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="37" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="78" hits="0" branch="False" />
+                <line number="79" hits="0" branch="False" />
+                <line number="81" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="74" hits="0" branch="False" />
+            <line number="75" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="77" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="37" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="78" hits="0" branch="False" />
+            <line number="79" hits="0" branch="False" />
+            <line number="81" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$IOBuilderBase/TryFinally@44" filename="IOBuilderBase.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Core.CompilerServices.ResumableStateMachine`1&lt;MFoundation.IOBuilderTypes/IOStateMachineData`2&lt;Ok,Error&gt;&gt;&amp;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="45" hits="0" branch="False" />
+                <line number="46" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="45" hits="0" branch="False" />
+            <line number="46" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="&lt;StartupCode$MFoundation&gt;.$IOBuilderBase/Return@54" filename="IOBuilderBase.fs" line-rate="0" branch-rate="1" complexity="1">
+          <methods>
+            <method name="Invoke" signature="(Microsoft.FSharp.Core.CompilerServices.ResumableStateMachine`1&lt;MFoundation.IOBuilderTypes/IOStateMachineData`2&lt;T,Error&gt;&gt;&amp;)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="55" hits="0" branch="False" />
+                <line number="56" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="55" hits="0" branch="False" />
+            <line number="56" hits="0" branch="False" />
+          </lines>
+        </class>
+      </classes>
+    </package>
+  </packages>
+</coverage>
