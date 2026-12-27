@@ -4,8 +4,8 @@
     <TargetFramework>net10.0</TargetFramework>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
 
-    <InformationalVersion>1.1.3</InformationalVersion>
-    <VersionPrefix>1.1.3</VersionPrefix>
+    <InformationalVersion>1.1.4</InformationalVersion>
+    <VersionPrefix>1.1.4</VersionPrefix>
     <Authors>mino-ri</Authors>
     <Copyright>© 2026 mino-ri</Copyright>
 
@@ -13,7 +13,7 @@
     <RepositoryUrl>$(PackageProjectUrl)</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <IsPackable>true</IsPackable>
-    <PackageId>Minori.Local.MFoundation</PackageId>
+    <PackageId>Minori.MFoundation</PackageId>
   </PropertyGroup>
 
   <ItemGroup>
