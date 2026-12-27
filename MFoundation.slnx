@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="LICENSE" />
+  </Folder>
+  <Project Path="MFoundation.fsproj" />
+  <Project Path="MFoundation.Test/MFoundation.Test.fsproj" />
+</Solution>

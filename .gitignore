@@ -5,7 +5,9 @@
 *.eto
 *.suo
 *.user
-*.sln
 packages
 /**/bin/*
 /**/obj/*
+/**/Release/*
+/**/coveragereport/*
+/**/TestResults/*
