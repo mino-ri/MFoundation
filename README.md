@@ -1,2 +1,2 @@
 # MFoundation
-F# foundations
+F# foundations for my personal use

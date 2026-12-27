@@ -11,3 +11,4 @@ packages
 /**/Release/*
 /**/coveragereport/*
 /**/TestResults/*
+/nupkg/**
